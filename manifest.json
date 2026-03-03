@@ -1,0 +1,11 @@
+{
+	"id": "new-tab-by-default",
+	"name": "New Tab by Default",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "Open links, files, and search results in a new tab by default — configurable per source.",
+	"author": "Daniel \"Klokie\" Grossfeld",
+	"authorUrl": "https://klokie.com",
+	"fundingUrl": "https://ko-fi.com/klokie",
+	"isDesktopOnly": false
+}
